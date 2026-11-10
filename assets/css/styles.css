@@ -624,6 +624,10 @@ body {
 .session-prose p {
   margin-bottom: 0.75rem;
   text-indent: 0;
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  text-wrap: pretty;
 }
 
 .session-prose p:last-child {
